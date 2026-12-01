@@ -6,7 +6,7 @@
   "dependencies": {
     "callsite": "^1.0.0",
     "function-args": "^1.0.10",
-    "glob": "^10.3.3"
+    "glob": "^15.0.0"
   },
   "scripts": {
     "test": "mocha ./test/index.js --harmony -R spec"
